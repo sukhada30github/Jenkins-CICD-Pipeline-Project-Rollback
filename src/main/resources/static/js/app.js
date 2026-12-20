@@ -16,12 +16,12 @@
 
   function logo(tool, cls) {
     var wrap = el('span', cls);
-    if (!tool.icon) { wrap.appendChild(fallback(tool, cls)); return wrap; }
+    if (!tool.icon) { wrap.appendChild(fallback(tool)); return wrap; }
     var img = new Image();
     img.alt = tool.name + ' logo';
     img.loading = 'lazy';
     img.src = DEVICON + tool.icon;
-    img.onerror = function () { wrap.innerHTML = ''; wrap.appendChild(fallback(tool, cls)); };
+    img.onerror = function () { wrap.innerHTML = ''; wrap.appendChild(fallback(tool)); };
     wrap.appendChild(img);
     return wrap;
   }

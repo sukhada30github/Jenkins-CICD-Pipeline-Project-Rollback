@@ -12,6 +12,7 @@ jenkins-demoapp-project/
 ├── .gitignore
 ├── README.md
 ├── k8s/deployment.yaml
+├── k8s/service.yaml
 └── src/main
     ├── java/com/example/demoapp/DemoAppApplication.java
     └── resources/static/        <- dark-theme website (index.html, css/, js/)
@@ -44,7 +45,7 @@ Open `http://localhost:8080/` to see the dark-theme devopsGirl-Sukhada site. Hea
 Update the image in `k8s/deployment.yaml` if deploying manually, then run:
 
 ```bash
-kubectl apply -f k8s/deployment.yaml
+kubectl apply -f k8s/
 kubectl get deployments,pods,services
 kubectl rollout status deployment/demoapp
 ```

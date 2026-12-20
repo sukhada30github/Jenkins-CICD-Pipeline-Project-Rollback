@@ -23,7 +23,8 @@ pipeline {
                     sh '''
                       mvn -B sonar:sonar \\
                         -Dsonar.projectKey=$SONAR_PROJECT_KEY \\
-                        -Dsonar.projectName=$SONAR_PROJECT_NAME
+                        -Dsonar.projectName=$SONAR_PROJECT_NAME \\
+                        -Dsonar.coverage.exclusions=**/static/**
                     '''
                 }
             }
